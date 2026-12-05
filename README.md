@@ -32,7 +32,7 @@ Server systems, data persistence, and network code are intentionally **not** pub
 
 ## Related projects
 
-- **Web edition** — a browser mini-game with the same characters (private, insiders only)
+- **Web edition** — a browser mini-game with the same characters: [play it here](https://masaki2310.github.io/teruyan-challenge/) (password-protected, insiders only)
 - **Smartwatch edition** — Amazfit GTS 4 (Zepp OS) version, submitted for store review
 - Updates and 4-panel comics on X: [@teruyan_otoku](https://x.com/teruyan_otoku)
 
@@ -51,6 +51,6 @@ Server systems, data persistence, and network code are intentionally **not** pub
 - コードベース: Luau 112ファイル・約55,000行、内部ビルド400回超（公開前に実機検証）
 - `samples/` には本番コードから抜粋したクライアント側スクリプトを未改変で掲載（サーバー・データ保存・通信まわりは未公開のため含めていません）
 
-関連: Web版（身内限定・非公開） / Amazfit GTS 4 時計版（審査提出済み） / X [@teruyan_otoku](https://x.com/teruyan_otoku)
+関連: [Web版](https://masaki2310.github.io/teruyan-challenge/)（合言葉制・身内限定） / Amazfit GTS 4 時計版（審査提出済み） / X [@teruyan_otoku](https://x.com/teruyan_otoku)
 
 © MASAKI. All rights reserved.（掲載コードはポートフォリオ目的のみ。再利用・再配布のライセンスは付与しません）
